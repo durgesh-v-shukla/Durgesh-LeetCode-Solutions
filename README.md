@@ -1,0 +1,18 @@
+# Durgesh's LeetCode Solutions
+
+I'm restarting my DSA journey properly, starting 1 January 2027.
+
+This repository holds the problems I solve along the way. I'll keep uploading solutions as I go, so it works as both a progress log and my revision notes.
+
+## Goals
+
+- Practise consistently
+- Understand the pattern behind each problem instead of memorising the answer
+- Improve my solutions after they're accepted, especially time and space complexity
+- Revisit the problems I struggled with
+
+## About me
+
+I'm Durgesh Shukla, a third-year Computer Engineering student at VIT Pune.
+
+Portfolio: [durgeshshukla.tech]([https://durgesh-shukla.vercel.app](https://www.durgeshshukla.tech/))
