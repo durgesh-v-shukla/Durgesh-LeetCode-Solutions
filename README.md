@@ -16,3 +16,15 @@ This repository holds the problems I solve along the way. I'll keep uploading so
 I'm Durgesh Shukla, a third-year Computer Engineering student at VIT Pune.
 
 Portfolio: [durgeshshukla.tech]([https://durgesh-shukla.vercel.app](https://www.durgeshshukla.tech/))
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [1929-concatenation-of-array](https://github.com/durgesh-v-shukla/Durgesh-LeetCode-Solutions/tree/master/1929-concatenation-of-array) |
+## Simulation
+|  |
+| ------- |
+| [1929-concatenation-of-array](https://github.com/durgesh-v-shukla/Durgesh-LeetCode-Solutions/tree/master/1929-concatenation-of-array) |
+<!---LeetCode Topics End-->
