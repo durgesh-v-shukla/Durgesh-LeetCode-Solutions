@@ -26,5 +26,14 @@ Portfolio: [durgeshshukla.tech]([https://durgesh-shukla.vercel.app](https://www.
 ## Simulation
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/durgesh-v-shukla/Durgesh-LeetCode-Solutions/tree/master/0412-fizz-buzz) |
 | [1929-concatenation-of-array](https://github.com/durgesh-v-shukla/Durgesh-LeetCode-Solutions/tree/master/1929-concatenation-of-array) |
+## Math
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/durgesh-v-shukla/Durgesh-LeetCode-Solutions/tree/master/0412-fizz-buzz) |
+## String
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/durgesh-v-shukla/Durgesh-LeetCode-Solutions/tree/master/0412-fizz-buzz) |
 <!---LeetCode Topics End-->
